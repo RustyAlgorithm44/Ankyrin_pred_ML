@@ -1,0 +1,74 @@
+Hydrophobicity index:
+https://web.expasy.org/protscale/pscale/Hydropath.Doolittle.html
+
+Polarity index:
+https://web.expasy.org/protscale/pscale/PolarityGrantham.html
+
+Aromaticity index:
+https://pubs.acs.org/doi/full/10.1021/acsanm.0c03047#:~:text=Graphene%20and%20the-,Aromaphilicity%20Index%20of%20Amino%20Acids,-amino%20acid
+
+ML project datasource:
+https://www.nature.com/articles/s41551-022-00991-2#Sec26
+
+Articles for AMP prediction:
+1. https://link.springer.com/article/10.1007/s11517-021-02443-6
+2. https://www.nature.com/articles/s41551-022-00991-2
+3. https://www.nature.com/articles/s41598-018-19752-w
+4. https://europepmc.org/article/MED/35298806
+
+Text to fasta:
+def convert_to_fasta(input_file, output_file):
+    with open(input_file, 'r') as infile, open(output_file, 'w') as outfile:
+        for i, line in enumerate(infile, 1):
+            sequence = line.strip()
+            outfile.write(f">{i}\n{sequence}\n")
+
+# Replace 'input_sequences.txt' and 'output_sequences.fasta' with your actual file names
+convert_to_fasta('input_sequences.txt', 'output_sequences.fasta')
+
+49 amino acid properties:
+https://www.iitm.ac.in/bioinfo/fold_rate
+
+Ankyrin paper link:
+https://bmcbioinformatics.biomedcentral.com/articles/10.1186/s12859-014-0440-9
+
+1. Ankyrin non-specific interaction & ubiquitination process, cancer
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7826745/
+
+2. Ankyrin & Neurological diseases
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8289910/
+
+3. Ankyrin repeat domain influence in Apple with respect to abiotic stress regulating salt tolerance and ABA sensitivity
+https://link.springer.com/article/10.1007/s00299-020-02642-9
+
+4. Ankyrin & its clinical significance
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7286341/
+
+5. Ankyrin - repeat conferring rust resistance in wheat
+https://www.nature.com/articles/s41467-020-20777-x
+
+
+1. Ankyrin non-specific interaction & ubiquitination process, cancer
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7826745/
+
+2. Ankyrin & Neurological diseases - rindhya
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8289910/
+
+3. Emerging functions for ANKHD1 in cancer-related signaling pathways and cellular processes
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7473474/
+
+4. Ankyrin & its clinical significance - guruguhan
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7286341/
+
+5. Ankyrin - repeat conferring rust resistance in wheat - guruguhan 
+https://www.nature.com/articles/s41467-020-20777-x
+
+6. Identifying tandem Ankyrin repeats in protein structures - rindhya
+https://bmcbioinformatics.biomedcentral.com/articles/10.1186/s12859-014-0440-9
+
+
+2014 article:
+https://bmcbioinformatics.biomedcentral.com/articles/10.1186/s12859-014-0440-9
+
+pca in R:
+https://www.r-bloggers.com/2021/05/principal-component-analysis-pca-in-r/
